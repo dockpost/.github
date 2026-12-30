@@ -4,7 +4,7 @@
 
 <h1 align="center">Dockpost</h1>
 
-<p align="center"><b>Calm mail. Nothing more.</b></p>
+<p align="center"><b>The mail client you can take apart.</b></p>
 
 <p align="center">
   An open-source mail client for Windows, macOS and Linux with a deliberately small core.<br>
